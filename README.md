@@ -28,7 +28,7 @@ not necessarily usable for anyone else.
 List and manipulate Lightroom Classic XMP sidecar data
 
 ```
-usage: lr-xmp-tool [-h] [-v] [-d] [-l] [-a] [-m MATCH] [-k KEYWORDS] [-i] [-n] image [image ...]
+usage: lr-xmp-tool [-h] [-v] [-d] [-l] [-a] [-m MATCH] [-k KEYWORDS] [--crop] [-2] [-i] [-n] image [image ...]
 
 Lightroom Classic XMP manipulation tool
 
@@ -45,6 +45,8 @@ options:
                         output meta data keywords containing MATCH
   -k KEYWORDS, --keywords KEYWORDS
                         use meta data KEYWORDS, "+" adds
+  --crop                use CropTop/Left/Bottom/Right/Angle keywords
+  -2, --float2          output float numbers as +/-D.DD
   -i, --interpolate     interpolate numeric meta data values for KEYWORDS
   -n, --no-change       dry run, no change to meta data
 
