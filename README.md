@@ -1,8 +1,8 @@
-# Astropy-Workbench
+# Imaging Workbench
 
 Python Image Processing Scripts
 
-Copyright 2024-2025 Martin Junius
+Copyright 2024-2026 Martin Junius
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
